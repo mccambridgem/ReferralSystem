@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-arch-50: #eff8ff;
+  --color-arch-100: #dbeefe;
+  --color-arch-200: #bfe0fe;
+  --color-arch-300: #93ccfd;
+  --color-arch-400: #60b0fa;
+  --color-arch-500: #3b91f6;
+  --color-arch-600: #2573eb;
+  --color-arch-700: #1d5dd8;
+  --color-arch-800: #1e4baf;
+  --color-arch-900: #1e428a;
+  --color-arch-950: #172a54;
+
+  --color-success-50: #f0fdf4;
+  --color-success-500: #22c55e;
+  --color-success-600: #16a34a;
+
+  --color-warning-50: #fffbeb;
+  --color-warning-500: #f59e0b;
+  --color-warning-600: #d97706;
+
+  --color-danger-50: #fef2f2;
+  --color-danger-500: #ef4444;
+  --color-danger-600: #dc2626;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+}
